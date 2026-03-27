@@ -18,6 +18,7 @@ public class DeptController {
 
     @GetMapping
     public List<Dept> getAll() {
+    	System.out.println("2.0");
         return deptService.findAll();
     }
 }
